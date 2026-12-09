@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Excel-Fundamental-Booster
 build experience of different types of function in excel
 =======
@@ -18,7 +18,6 @@ build experience of different types of function in excel
 ## 📋 Table of Contents
 
 - [📌 Overview](#-overview)
-- [🖼️ Project Preview](#️-project-preview)
 - [🎯 Problem Statement](#-problem-statement)
 - [✨ Key Features](#-key-features)
 - [🏗️ Project Structure](#️-project-structure)
