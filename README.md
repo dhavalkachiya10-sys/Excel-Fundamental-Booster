@@ -1,7 +1,3 @@
-
-# Excel-Fundamental-Booster
-build experience of different types of function in excel
-=======
 <div align="center">
 
 # -- ! Excel Functions & Formulas Practice ! -  -
