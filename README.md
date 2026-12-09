@@ -45,16 +45,6 @@ This project is designed to:
 - Understand **relative vs absolute cell references**
 - Build calculated columns such as Total, Percentage, Grade, Pass/Fail and Discount Eligibility
 
----
-
-## 🖼️ Project Preview
-
-<div align="center">
-
-</div>
-
----
-
 ## 🎯 Problem Statement
 
 > **Objective:** Use Excel formulas to calculate, classify, search and transform data in three different real-world style datasets.
