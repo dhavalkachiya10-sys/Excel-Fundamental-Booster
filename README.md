@@ -51,15 +51,6 @@ This project is designed to:
 
 <div align="center">
 
-### 🎓 Sheet 1 — Student Records
-![Sheet 1 - Student Data](Sheet1_Student_Data.png)
-
-### 💰 Sheet 2 — Sales Records
-![Sheet 2 - Sales Data](Sheet2_Sales_Data.png)
-
-### 👔 Sheet 3 — Employee Records
-![Sheet 3 - Employee Data](Sheet3_Employee_Data.png)
-
 </div>
 
 ---
